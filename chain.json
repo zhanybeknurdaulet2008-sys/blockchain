@@ -1,0 +1,42 @@
+{
+  "blocks": [
+    {
+      "index": 0,
+      "timestamp": "2026-12-19T18:51:34",
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "merkle_root": "2f24f2a73001d5a1634079bab4877f0c55962ecbd8d3099b33c9a8bef9f0fbff",
+      "miner": "system_artificial",
+      "nonce": 0,
+      "records": [
+        "Genesis block assisted by Gemini"
+      ],
+      "hash": "3ed86fd6322b42dcb72a4dc142462f5dd982a56a10cc04abee156bc1554b9fb5"
+    },
+    {
+      "index": 1,
+      "timestamp": "2026-12-19T19:02:37",
+      "previous_hash": "3ed86fd6322b42dcb72a4dc142462f5dd982a56a10cc04abee156bc1554b9fb5",
+      "merkle_root": "2359f373ffa9b4b7ab38b2fed5814ebd71e8c293b4b4b3498256214d7c87387d",
+      "miner": "Miner1_artificial",
+      "nonce": 173,
+      "records": [
+        "reward (generated) -> Miner1_artificial: 50",
+        "Nurkhat -> Temir: 5000"
+      ],
+      "hash": "00e36cc460e68201a914bf38a4c8d07601730bd1adbe29e1de24448b7e9fa2ac"
+    },
+    {
+      "index": 2,
+      "timestamp": "2026-12-20T13:17:16",
+      "previous_hash": "00e36cc460e68201a914bf38a4c8d07601730bd1adbe29e1de24448b7e9fa2ac",
+      "merkle_root": "49de8eb57fabca58afe3fe210c81a39a975a77aa6884f6f21b999f15586ae48f",
+      "miner": "Miner1_artificial",
+      "nonce": 781,
+      "records": [
+        "reward (generated) -> Miner1_artificial: 50"
+      ],
+      "hash": "00525ea53dceb7cdbe0fbd95d01998b0b9dc60dc19247ff27eada15c73c01ac4"
+    }
+  ],
+  "pending": []
+}
